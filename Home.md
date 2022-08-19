@@ -10,6 +10,8 @@ Join the conversation around the oneleif website on Discord: [![](https://img.sh
 
 File a new issue using GitHub's Issues if you find a bug.
 
+If you have questions or want to engage in a particular topic here specific to this repo, please use the [Discussions](https://github.com/oneleif/VaporWebsite/discussions).
+
 ## Project Contents
 * [olWebsite-Back End](https://github.com/oneleif/VaporWebsite): This is the project containing the back-end and API for the website and mobile apps. The website is written in Swift, using the [Vapor Web Framework](https://vapor.codes/)
 * [olWebsite-Front End](https://github.com/oneleif/olWebsite-React): This is the project containing the front-end for the website including all of the design documentation and other required information to get started.
